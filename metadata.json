@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS AI",
+  "description": "AI-powered Career Operating System for college students and fresh graduates combining personalized career planning, skill development, human mentorship, and opportunity tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
